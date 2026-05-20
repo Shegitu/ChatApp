@@ -1,0 +1,8 @@
+com\chat\server\Server.class
+com\chat\server\ClientHandler.class
+com\chat\server\Connection.class
+com\chat\database\UserDAO.class
+com\chat\database\DBConnection.class
+com\chat\client\FileSender.class
+com\chat\Main.class
+chat\client\Client.class
